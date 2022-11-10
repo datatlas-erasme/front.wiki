@@ -3,10 +3,10 @@
 Le développement de DatAtlas se fait en méthode agile par sprint successifs de 2 à 3 semaines. 
 Ce document est une feuille de route prévisionnelle des sprints à venir. 
 
-**25/10 - 16/11 : v0.5.5 **
+**25/10 - 16/11 : v0.5.5**
 * Impact : 
-* * Finalisation des entretiens 
-* * Définition des impacts recherchés du projet 
+ * Finalisation des entretiens 
+ * Définition des impacts recherchés du projet 
 
 * UX/UI : 
 * * Intégration de l'équipe design Sia
