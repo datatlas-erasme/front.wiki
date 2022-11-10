@@ -104,6 +104,7 @@ Pour la suite :
 * Intégration des deuxièmes versions des maquettes mobile et desktop (si non réalisé précédemment) 
 * Intégration progressive des retours des usagers 
 * Mesure régulière des indicateurs d'impact 
+* Production de la documentation finale (vidéos interviews, guide utilisateur etc.) 
 
 # English version 
 
@@ -213,4 +214,4 @@ For the following:
 * Integration of second versions of mobile and desktop models (if not done previously)
 * Gradual integration of user feedback
 * Regular measurement of impact indicators
- 
+ * Production of the final documentation (video interviews, user guide etc.)
