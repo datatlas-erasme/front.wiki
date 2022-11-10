@@ -99,15 +99,118 @@ Ce document est une feuille de route prévisionnelle des sprints à venir.
 * Dev : 
   * Clean et documentation du code 
 
+Pour la suite : 
+* Suivi d'expérimentation 
+* Intégration des deuxièmes versions des maquettes mobile et desktop (si non réalisé précédemment) 
+* Intégration progressive des retours des usagers 
+* Mesure régulière des indicateurs d'impact 
+
 # English version 
 
-For the development of DatAtlas, the project team uses agile management.
-This document is a provisional roadmap of the upcoming sprints. 
+[ENGLISH VERSION BELOW]
 
-**25/10 - 16/11 : v0.5.5 **
-Onboarding Sia design team and Ctrl+S ecoconception team.  
-End of specific versions "Manger Local" and industry 
+The development of DatAtlas is done in agile method by successive sprints of 2 to 3 weeks.
+This document is a provisional roadmap of the upcoming sprints.
 
-**16/11 - 30/11 : v0.6.1**
-UX workshop #1 : 
+**25/10 - 16/11: v0.5.5**
+* Impact :
+  * Finalization of interviews
+  * Definition of the desired impacts of the project
+
+* UX/UI:
+  * Integration of the Sia design team
+
+* Eco conception :
+  * Integration of the Ctrl+S team
+
+* Developer:
+  * End of the specific "Manger Local" (mobile and desktop) and "Industrial Mediation" (desktop) versions
+
+**16/11 - 30/11: v0.6.1**
+* Impact :
+  * Definition of project impact indicators
+
+* UX/UI:
+  * Preparation of the upcoming workshops
+  * UX workshop #1: Global user journey and user flow for creating a map project
+
+* Eco conception :
+  * Participation and orientation during the UX workshop #1
+  * Recommendations for upcoming UX #2 and UI workshops (see audit questionnaire)
+
+* Development:
+  * Finalization of mobile "Industrial Mediation" version
+  * Generic modal behavior
+  * Implementation of theme selection
+
+**30/11 - 14/12: v0.6.2**
+* UX/UI:
+  * Delivery of UX models of the courses for the creation of maps (also called admin front-aoffice). Possibility of a first UI integration?
+  * UX workshop #2: Map templates
+  * UI Workshop
+
+* Eco conception :
+  * Feedback on project impact indicators, addition of specific indicators
+  * Recommendations for dev integrations (see audit questionnaire)
+
+* Development:
+  * Integration of front-office admin models
+  * Finalization of the "Search bar" module
+
+**14/12 - 04/01: v0.6.3**
+* UX/UI:
+  * Capitalization on the workshops
+  * Delivery of front-office admin UI models
+  * UX/UI modeling of cartographic interfaces: 2 desktop versions, 2 mobile versions
+
+* Eco conception :
+  * Feedback on the UX/UI models made
+
+* Development:
+  * Integration of front-office admin models
+  * Integration of models (1 desktop version, 1 mobile) of maps
+
+**01/04 - 01/18: v0.6.4**
+* Project management :
+  * Internal communication #1 to reach all potential DatAtlas users 
+
+* UX/UI:
+  * Delivery of UX/UI models of the maps
+  * User testing workshop
+
+* Development:
+  * Integration of cartographic models
+  * Added statistical measurement tool
+
+* Documents:
+  * Scripting of the DatAtlas teaser video
+
+**01/18 - 02/01: v0.6.5**
+* UX/UI:
+  * Formalization of test returns, integration into models
+
+* Eco conception :
+  * Final project audit workshop
+
+* Developer:
+  * Finalization of the integration of models
+  * Clean and code documentation
+
+* Documents:
+  * Realization of the DatAtlas teaser video
+  * Realization of a PDF user tutorial
+
+**02/01 - 02/15: v0.7**
+* Project management :
+  * Metropolis communication #2: broadcast of the video, reminder of the opening of the tool
+  * Launch of the experimentation phase: distribution of access and documentation to registered users
+
+* Developer:
+  * Clean and code documentation
+
+For the following:
+* Experiment follow-up
+* Integration of second versions of mobile and desktop models (if not done previously)
+* Gradual integration of user feedback
+* Regular measurement of impact indicators
  
