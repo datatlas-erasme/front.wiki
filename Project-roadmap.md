@@ -22,8 +22,8 @@ Ce document est une feuille de route prévisionnelle des sprints à venir.
   * Définition des indicateurs d'impact du projet 
 
 * UX/UI : 
- * Préparation des différents ateliers 
- * Atelier UX #1 :  Parcours utilisateurs global et user flow de création d’un projet de carte
+  * Préparation des différents ateliers 
+  * Atelier UX #1 :  Parcours utilisateurs global et user flow de création d’un projet de carte
 
 * Ecoconception : 
   * Participation et orientation durant l'atelier UX #1 
