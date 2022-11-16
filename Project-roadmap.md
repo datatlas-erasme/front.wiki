@@ -85,6 +85,7 @@ Ce document est une feuille de route prévisionnelle des sprints à venir.
 
 * Dev : 
   * Finalisation de l'intégration des maquettes 
+  * Gestion des comptes 
   * Clean et documentation du code 
 
 * Documentation : 
