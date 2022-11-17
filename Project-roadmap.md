@@ -81,7 +81,7 @@ Ce document est une feuille de route prévisionnelle des sprints à venir.
   * Formalisation des retours de tests, intégration aux maquettes 
 
 * Ecoconception : 
-  * Atelier final d'audit du projet 
+  * Atelier final d'audit du projet : guidelines pour la suite, points en suspens  
 
 * Dev : 
   * Finalisation de l'intégration des maquettes 
@@ -89,7 +89,7 @@ Ce document est une feuille de route prévisionnelle des sprints à venir.
   * Clean et documentation du code 
 
 * Documentation : 
-  * Réalisation de la vidéo teaser de DatAtlas 
+  * Réalisation de la vidéo teaser de DatAtlas (à confirmer) 
   * Réalisation d'un tutoriel d'utilisation PDF 
 
 **01/02 - 15/02 : v0.7**
